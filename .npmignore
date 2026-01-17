@@ -1,0 +1,8 @@
+*.ts
+tsconfig.json
+.git
+.gitignore
+__tests__
+jest.config.js
+eslint.config.mjs
+coverage

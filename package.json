@@ -1,0 +1,48 @@
+{
+  "name": "express-trace-id",
+  "version": "1.0.0",
+  "description": "express-trace-id is a lightweight Express middleware that ensures every incoming request has a traceability identifier.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SionYoung/express-trace-id.git"
+  },
+  "homepage": "https://github.com/SionYoung/express-trace-id#readme",
+  "bugs": {
+    "url": "https://github.com/SionYoung/express-trace-id/issues"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "lint": "eslint index.ts",
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": [
+    "express",
+    "trace",
+    "id"
+  ],
+  "author": "Sion Young",
+  "license": "ISC",
+  "peerDependencies": {
+    "express": "^4.0.0 || ^5.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/jest": "^30.0.0",
+    "@types/supertest": "^6.0.3",
+    "@typescript-eslint/eslint-plugin": "^8.53.0",
+    "@typescript-eslint/parser": "^8.53.0",
+    "eslint": "^9.39.2",
+    "express": "^5.0.1",
+    "jest": "^30.2.0",
+    "supertest": "^7.2.2",
+    "ts-jest": "^29.4.6",
+    "typescript": "^5.7.2"
+  }
+}
